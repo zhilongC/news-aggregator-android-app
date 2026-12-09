@@ -2,7 +2,7 @@
 
 用系统 WebView 打开 [https://news.mrcao.tech](https://news.mrcao.tech) 的 Android 壳。桌面名称为「新闻聚合」，包名 `tech.mrcao.news`。站点改版不需要改 App。
 
-当前版本：`versionName` 1.0.1（`versionCode` 2）。
+当前版本：`versionName` 1.0.2（`versionCode` 3）。
 
 ## 行为
 
