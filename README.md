@@ -2,10 +2,11 @@
 
 用系统 WebView 打开 [https://news.mrcao.tech](https://news.mrcao.tech) 的 Android 壳。桌面名称为「新闻聚合」，包名 `tech.mrcao.news`。站点改版不需要改 App。
 
-当前版本：`versionName` 1.0.2（`versionCode` 3）。
+当前版本：`versionName` 1.0.3（`versionCode` 4）。
 
 ## 行为
 
+- 冷启动先显示炭黑底启动页（龙标与「新闻聚合」）。系统启动窗口也是同一炭黑色，避免白屏。首页内容真正画出来后启动页淡出；主文档加载失败则让出带「重试」的错误页。
 - 启动后全屏加载首页。JavaScript 与 DOM storage 已开启，登录态沿用 WebView 默认 Cookie。
 - 所有 `http` / `https` 链接（包括外站原文）都留在 WebView 内。
 - 仅 `mailto:`、`tel:` 等非 http(s) 链接交给系统（`ACTION_VIEW`）。
